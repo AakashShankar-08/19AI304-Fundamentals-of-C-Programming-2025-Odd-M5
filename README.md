@@ -10,6 +10,7 @@
 # Algorithm:
 ### Step 1:
   Start
+  
 ### Step 2: 
   Include the standard input-output library: #include<stdio.h>.
 ### Step 3:
